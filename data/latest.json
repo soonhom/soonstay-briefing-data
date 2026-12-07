@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T09:21:43+09:00",
-  "date": "2026-12-06",
-  "weekday": "일",
-  "is_swim_day": true,
+  "generated_at": "2026-12-07T09:26:50+09:00",
+  "date": "2026-12-07",
+  "weekday": "월",
+  "is_swim_day": false,
   "fx": {
     "usd": {
       "latest": 1319.85,
@@ -79,319 +79,319 @@
   },
   "weather": {
     "today_min": {
-      "temp": 14.4,
-      "hour": "09시"
+      "temp": 14.8,
+      "hour": "01시"
     },
     "today_max": {
-      "temp": 19.5,
-      "hour": "00시"
+      "temp": 16.5,
+      "hour": "12시"
     },
-    "yesterday_min": 6.9,
+    "yesterday_min": 14.1,
     "yesterday_max": 19.5,
-    "max_diff_vs_yesterday": 0.0,
+    "max_diff_vs_yesterday": -3.0,
     "max_pop": 100,
-    "walk_window": "08시~10시",
-    "caution_window": "14시~23시",
+    "walk_window": "07시~10시",
+    "caution_window": "13시~22시",
     "hourly": [
       {
         "hour": 0,
-        "temp": 19.5,
-        "pop": 100,
-        "wind": 5.02,
-        "sky": "강한 비"
-      },
-      {
-        "hour": 1,
-        "temp": 19.3,
-        "pop": 100,
-        "wind": 4.36,
+        "temp": 14.9,
+        "pop": 94,
+        "wind": 3.05,
         "sky": "비"
       },
       {
-        "hour": 2,
-        "temp": 19.0,
-        "pop": 100,
-        "wind": 4.16,
-        "sky": "이슬비"
+        "hour": 1,
+        "temp": 14.8,
+        "pop": 96,
+        "wind": 3.24,
+        "sky": "강한 이슬비"
       },
       {
-        "hour": 3,
-        "temp": 18.5,
-        "pop": 100,
-        "wind": 2.67,
+        "hour": 2,
+        "temp": 14.8,
+        "pop": 93,
+        "wind": 3.5,
         "sky": "약한 이슬비"
       },
       {
+        "hour": 3,
+        "temp": 15.0,
+        "pop": 84,
+        "wind": 3.28,
+        "sky": "구름 조금"
+      },
+      {
         "hour": 4,
-        "temp": 17.7,
-        "pop": 86,
-        "wind": 1.53,
+        "temp": 15.0,
+        "pop": 63,
+        "wind": 3.4,
         "sky": "흐림"
       },
       {
         "hour": 5,
-        "temp": 16.8,
-        "pop": 67,
-        "wind": 0.73,
+        "temp": 15.0,
+        "pop": 37,
+        "wind": 3.53,
         "sky": "흐림"
       },
       {
         "hour": 6,
-        "temp": 16.2,
-        "pop": 49,
-        "wind": 1.26,
-        "sky": "약한 이슬비"
+        "temp": 15.0,
+        "pop": 16,
+        "wind": 3.49,
+        "sky": "흐림"
       },
       {
         "hour": 7,
-        "temp": 15.1,
-        "pop": 33,
-        "wind": 1.63,
+        "temp": 15.0,
+        "pop": 6,
+        "wind": 3.54,
         "sky": "흐림"
       },
       {
         "hour": 8,
-        "temp": 14.5,
-        "pop": 19,
-        "wind": 1.93,
+        "temp": 15.1,
+        "pop": 3,
+        "wind": 3.4,
         "sky": "흐림"
       },
       {
         "hour": 9,
-        "temp": 14.4,
-        "pop": 12,
-        "wind": 2.25,
-        "sky": "구름 조금"
+        "temp": 15.4,
+        "pop": 6,
+        "wind": 3.18,
+        "sky": "흐림"
       },
       {
         "hour": 10,
-        "temp": 15.2,
-        "pop": 15,
-        "wind": 2.47,
-        "sky": "구름 조금"
+        "temp": 15.8,
+        "pop": 19,
+        "wind": 3.01,
+        "sky": "흐림"
       },
       {
         "hour": 11,
-        "temp": 15.8,
-        "pop": 26,
-        "wind": 2.88,
-        "sky": "구름 조금"
+        "temp": 16.2,
+        "pop": 38,
+        "wind": 2.86,
+        "sky": "흐림"
       },
       {
         "hour": 12,
-        "temp": 16.0,
-        "pop": 39,
-        "wind": 3.02,
-        "sky": "구름 조금"
+        "temp": 16.5,
+        "pop": 57,
+        "wind": 2.93,
+        "sky": "흐림"
       },
       {
         "hour": 13,
-        "temp": 15.4,
-        "pop": 55,
-        "wind": 2.86,
+        "temp": 16.2,
+        "pop": 73,
+        "wind": 2.53,
         "sky": "이슬비"
       },
       {
         "hour": 14,
-        "temp": 15.4,
-        "pop": 74,
-        "wind": 2.88,
-        "sky": "강한 이슬비"
+        "temp": 16.1,
+        "pop": 88,
+        "wind": 2.3,
+        "sky": "약한 비"
       },
       {
         "hour": 15,
-        "temp": 15.4,
-        "pop": 88,
-        "wind": 3.05,
-        "sky": "약한 이슬비"
+        "temp": 15.9,
+        "pop": 98,
+        "wind": 2.77,
+        "sky": "비"
       },
       {
         "hour": 16,
-        "temp": 15.3,
-        "pop": 94,
-        "wind": 3.11,
-        "sky": "약한 이슬비"
+        "temp": 15.9,
+        "pop": 100,
+        "wind": 3.22,
+        "sky": "약한 비"
       },
       {
         "hour": 17,
-        "temp": 15.3,
-        "pop": 94,
-        "wind": 2.64,
-        "sky": "약한 이슬비"
+        "temp": 15.9,
+        "pop": 100,
+        "wind": 2.42,
+        "sky": "비"
       },
       {
         "hour": 18,
-        "temp": 15.1,
-        "pop": 94,
-        "wind": 3.44,
-        "sky": "약한 이슬비"
+        "temp": 15.9,
+        "pop": 100,
+        "wind": 1.8,
+        "sky": "비"
       },
       {
         "hour": 19,
-        "temp": 15.1,
-        "pop": 93,
-        "wind": 2.97,
-        "sky": "약한 이슬비"
+        "temp": 16.0,
+        "pop": 100,
+        "wind": 3.86,
+        "sky": "비"
       },
       {
         "hour": 20,
-        "temp": 15.0,
-        "pop": 91,
-        "wind": 2.92,
-        "sky": "약한 비"
+        "temp": 16.1,
+        "pop": 100,
+        "wind": 2.19,
+        "sky": "강한 비"
       },
       {
         "hour": 21,
-        "temp": 15.0,
-        "pop": 88,
-        "wind": 2.91,
-        "sky": "약한 비"
-      },
-      {
-        "hour": 22,
-        "temp": 14.9,
-        "pop": 85,
-        "wind": 2.95,
+        "temp": 16.0,
+        "pop": 94,
+        "wind": 2.34,
         "sky": "이슬비"
       },
       {
-        "hour": 23,
-        "temp": 14.9,
-        "pop": 82,
-        "wind": 2.82,
+        "hour": 22,
+        "temp": 15.9,
+        "pop": 73,
+        "wind": 1.94,
         "sky": "약한 이슬비"
+      },
+      {
+        "hour": 23,
+        "temp": 15.6,
+        "pop": 44,
+        "wind": 1.66,
+        "sky": "강한 이슬비"
       }
     ],
     "source": "Open-Meteo (기상청 KMA 모델)"
   },
   "marine": {
     "at_0600": {
-      "wave_m": 1.16,
+      "wave_m": 1.44,
       "sea_temp_c": 16.5
     },
-    "wave_max_m": 1.38,
+    "wave_max_m": 1.54,
     "suit_guide": "수트 권장",
     "visibility": "미제공 (공개 데이터 없음)",
     "hourly": [
       {
         "hour": 0,
-        "wave": 1.38,
-        "temp": 16.6
+        "wave": 1.36,
+        "temp": 16.5
       },
       {
         "hour": 1,
         "wave": 1.36,
-        "temp": 16.6
+        "temp": 16.5
       },
       {
         "hour": 2,
-        "wave": 1.32,
-        "temp": 16.6
+        "wave": 1.36,
+        "temp": 16.5
       },
       {
         "hour": 3,
-        "wave": 1.3,
-        "temp": 16.6
+        "wave": 1.36,
+        "temp": 16.5
       },
       {
         "hour": 4,
-        "wave": 1.26,
-        "temp": 16.6
+        "wave": 1.38,
+        "temp": 16.5
       },
       {
         "hour": 5,
-        "wave": 1.2,
-        "temp": 16.6
+        "wave": 1.42,
+        "temp": 16.5
       },
       {
         "hour": 6,
-        "wave": 1.16,
+        "wave": 1.44,
         "temp": 16.5
       },
       {
         "hour": 7,
-        "wave": 1.1,
+        "wave": 1.48,
         "temp": 16.5
       },
       {
         "hour": 8,
-        "wave": 1.04,
+        "wave": 1.5,
         "temp": 16.5
       },
       {
         "hour": 9,
-        "wave": 0.98,
+        "wave": 1.54,
         "temp": 16.5
       },
       {
         "hour": 10,
-        "wave": 0.96,
+        "wave": 1.52,
         "temp": 16.5
       },
       {
         "hour": 11,
-        "wave": 0.96,
-        "temp": 16.6
+        "wave": 1.48,
+        "temp": 16.5
       },
       {
         "hour": 12,
-        "wave": 0.94,
-        "temp": 16.6
+        "wave": 1.46,
+        "temp": 16.5
       },
       {
         "hour": 13,
-        "wave": 0.96,
-        "temp": 16.6
+        "wave": 1.44,
+        "temp": 16.5
       },
       {
         "hour": 14,
-        "wave": 0.98,
-        "temp": 16.7
+        "wave": 1.44,
+        "temp": 16.5
       },
       {
         "hour": 15,
-        "wave": 1.0,
-        "temp": 16.7
+        "wave": 1.42,
+        "temp": 16.5
       },
       {
         "hour": 16,
-        "wave": 1.02,
-        "temp": 16.7
+        "wave": 1.4,
+        "temp": 16.5
       },
       {
         "hour": 17,
-        "wave": 1.02,
-        "temp": 16.7
+        "wave": 1.38,
+        "temp": 16.5
       },
       {
         "hour": 18,
-        "wave": 1.04,
-        "temp": 16.7
+        "wave": 1.36,
+        "temp": 16.5
       },
       {
         "hour": 19,
-        "wave": 1.04,
-        "temp": 16.7
+        "wave": 1.3,
+        "temp": 16.5
       },
       {
         "hour": 20,
-        "wave": 1.04,
-        "temp": 16.7
+        "wave": 1.26,
+        "temp": 16.5
       },
       {
         "hour": 21,
-        "wave": 1.04,
-        "temp": 16.7
+        "wave": 1.2,
+        "temp": 16.5
       },
       {
         "hour": 22,
-        "wave": 1.06,
-        "temp": 16.7
+        "wave": 1.18,
+        "temp": 16.5
       },
       {
         "hour": 23,
-        "wave": 1.1,
-        "temp": 16.7
+        "wave": 1.14,
+        "temp": 16.5
       }
     ],
     "source": "Open-Meteo Marine"
